@@ -1,7 +1,12 @@
 {
   "name": "Unichain Sepolia Testnet",
   "chain": "ETH",
-  "rpc": ["https://sepolia.unichain.org"],
+  "rpc": [
+    "https://sepolia.unichain.org",
+    "https://unichain-sepolia-rpc.publicnode.com",
+    "wss://unichain-sepolia-rpc.publicnode.com",
+    "https://unichain-sepolia.rpc.thyme.sh/public"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Sepolia Ether",
@@ -12,6 +17,7 @@
   "shortName": "unichain-sep",
   "chainId": 1301,
   "networkId": 1301,
+  "icon": "unichain-testnet",
   "explorers": [
     {
       "name": "Unichain Sepolia Testnet Explorer",

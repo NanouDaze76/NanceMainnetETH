@@ -1,8 +1,12 @@
 {
   "name": "Metis Sepolia Testnet",
   "chain": "ETH",
-  "rpc": ["https://sepolia.metisdevops.link"],
-  "faucets": ["https://sepolia.faucet.metisdevops.link"],
+  "rpc": [
+    "https://sepolia.metisdevops.link",
+    "https://metis-sepolia-rpc.publicnode.com",
+    "wss://metis-sepolia-rpc.publicnode.com"
+  ],
+  "faucets": [],
   "nativeCurrency": {
     "name": "tMetis",
     "symbol": "tMETIS",
